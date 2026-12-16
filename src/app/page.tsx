@@ -1,25 +1,5 @@
+import { WorkloadForm } from "@/components/WorkloadForm";
+
 export default function Home() {
-  return (
-    <main className="min-h-screen bg-slate-950 px-6 py-20 text-white">
-      <section className="mx-auto max-w-4xl">
-        <p className="mb-4 text-sm font-semibold uppercase tracking-widest text-teal-400">
-          Meterline
-        </p>
-
-        <h1 className="max-w-3xl text-5xl font-bold tracking-tight">
-          Find out what your LLM workload should actually cost.
-        </h1>
-
-        <p className="mt-6 max-w-2xl text-lg text-slate-300">
-          LLM Cost Optimizer helps teams understand their current AI spend and
-          discover practical savings through better models, caching, batching,
-          and routing.
-        </p>
-
-        <button className="mt-8 rounded-lg bg-teal-400 px-6 py-3 font-semibold text-slate-950">
-          Analyze my workload
-        </button>
-      </section>
-    </main>
-  );
+  return <main className="min-h-screen bg-slate-50 px-5 py-12 text-slate-950 sm:px-8 sm:py-16"><section className="mx-auto max-w-5xl"><div className="mb-10 max-w-3xl"><p className="mb-4 text-sm font-bold uppercase tracking-[0.2em] text-teal-700">Meterline · LLM Cost Optimizer</p><h1 className="text-4xl font-bold tracking-tight sm:text-5xl">Tell us how your AI workload runs.</h1><p className="mt-4 text-lg leading-8 text-slate-600">Start with the models and traffic you use today. We&apos;ll turn this into a clear cost and savings report.</p></div><WorkloadForm /></section></main>;
 }
