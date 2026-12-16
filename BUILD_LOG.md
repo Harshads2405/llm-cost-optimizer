@@ -19,3 +19,11 @@
 **Stuck:** None.
 
 **Tomorrow:** Add the plain-English intake route, structured output validation, and a clear manual-form fallback.
+
+### Day 2 continuation
+
+**Shipped today:** Added the plain-English intake UI, server-side OpenAI-compatible intake endpoint, structured JSON response validation with Zod, editable AI-extracted fields, and manual fallback behavior. Replaced fabricated fallback pricing with a dated provider pricing catalogue and source documentation.
+
+**AI boundary:** The LLM only extracts workload fields. Cost calculations remain deterministic code.
+
+**Day 2 status:** Complete. Manual submission now uses the same Zod schema, and AI-estimated fields are visibly marked for review.

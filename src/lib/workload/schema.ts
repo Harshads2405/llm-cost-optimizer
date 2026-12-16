@@ -7,7 +7,7 @@ export const qualityRequirements = ["Must stay frontier", "Good enough is fine",
 export const workloadLineSchema = z.object({
   id: z.string(), name: z.string().min(1), provider: z.enum(providerOptions), model: z.string().min(1),
   requestsPerMonth: z.number().int().min(0), inputTokensPerRequest: z.number().int().min(0), outputTokensPerRequest: z.number().int().min(0),
-  taskType: z.enum(taskTypes), qualityRequirement: z.enum(qualityRequirements), repeatedPrefixShare: z.number().min(0).max(100), batchEligibleShare: z.number().min(0).max(100),
+  taskType: z.enum(taskTypes), qualityRequirement: z.enum(qualityRequirements), repeatedPrefixShare: z.number().min(0).max(100), batchEligibleShare: z.number().min(0).max(100), inferredFields: z.array(z.string()).optional(),
 });
 
 export type WorkloadLine = z.infer<typeof workloadLineSchema>;
